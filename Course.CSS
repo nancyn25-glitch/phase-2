@@ -1,0 +1,87 @@
+*{
+      padding: 0px;
+      margin: 0px;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+ }
+ header{
+    padding: 40px ;
+    height:100%;
+    background-color: rgb(69, 69, 177);
+     text-align: center;
+  
+
+ }
+ h3{
+    text-align: center;
+ }
+ p{
+   text-align: center;
+ }
+ nav a {
+    margin-left: 25px;
+    color: aliceblue;
+    text-decoration: none;
+   
+ }
+ .container{ 
+   display:grid;
+   grid-template-columns: repeat(2, 1fr); 
+   margin-left: 80PX;
+   margin-right: 100PX;
+
+   
+ }
+ #card{
+   width: 70%;
+   text-align: left;
+   margin-left: 20% ;
+   margin-top: 8%;
+  
+ 
+ }
+
+ li{
+   list-style:none;
+  }
+  li:hover{
+   color: rgb(69, 69, 177);
+  }
+ul {
+    list-style: none;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+ul li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+ footer{
+    padding: 15px;
+    height:100%;
+    background-color: rgb(69, 69, 177);
+    color: aliceblue;
+    padding-bottom: 15px;
+    margin-top: 10%;
+ }
+  nav a:hover{
+   transform: translateY(4s);
+   color:black;
+}
+h3:hover{
+   color:rgb(69, 69, 177); 
+  
+
+}
+@media (width: 768px) {
+  body {
+    background-color: lightblue;
+    color: rgb(122, 117, 117);
+  }
+}

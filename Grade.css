@@ -1,0 +1,51 @@
+*{
+    padding:0%;
+    margin: 0%;
+    text-align: center;
+}
+ header{
+    padding:5%;
+    height: 20%;
+    background-color: rgb(69, 69, 177);
+    text-align: center;
+ }
+ h1{
+   color: rgb(77, 77, 150);;
+ }
+ nav a {
+    margin-left: 25px;
+    color: aliceblue;
+    text-decoration: none;
+    
+ }
+ nav a:hover{
+   transform: translateY(4s);
+   color:black;
+  }
+table{
+  display:inline-block;
+ border-color: rgb(69, 69, 177);
+ border-spacing:30%;
+ 
+}
+table:hover{
+  color: rgb(77, 77, 150);
+
+}
+ footer{
+    padding: 15px;
+    height:100%;
+    background-color: rgb(69, 69, 177);
+    color: aliceblue;
+    padding-bottom: 15px;
+    margin-top: 10%;
+ }
+  nav a:hover{
+   transform: translateY(4s);
+   color:black;
+  }
+  caption{
+   background-color:rgb(69, 69, 177); 
+   color:white;
+  }
+  
